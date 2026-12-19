@@ -1,0 +1,6 @@
+{
+  "name": "TypingMaster",
+  "description": "Interactive touch typing tutor with structured 12-lesson courses, visual keyboard and hand hints, timed typing tests, typing games, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
